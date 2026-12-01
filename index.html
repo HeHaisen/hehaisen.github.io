@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="Haisen He is a master's student researching embodied AI, WAM and learning robot actions from video." name="description"/>
+<meta content="Haisen He is a master's student studying embodied in-context learning and AI agents." name="description"/>
 <title>Haisen He · 何海森</title>
 <link href="style.css" rel="stylesheet"/>
 </head>
 <body>
-<a class="skip" href="#research">Skip to research</a>
+<a class="skip" href="#publications">Skip to papers</a>
 <main>
 <header class="profile" id="about">
 <div class="identity">
@@ -22,25 +22,20 @@
 </div>
 <div class="bio">
 <p>I’m a master’s student at <strong>Southern University of Science and Technology</strong>. My research advisor is <a href="https://cme.suat-sz.edu.cn/info/1012/1262.htm">Prof. Zhiheng Ma</a> at <strong>Shenzhen University of Advanced Technology</strong>, where I’m completing my joint training.</p>
-<p>I study how robots can learn manipulation skills from video. A demonstration shows how an object moves, but the action that caused the motion is often unlabeled. I’m interested in how WAM and vision-language-action policies can use that visual evidence to choose actions, and how reinforcement learning can refine those choices through interaction.</p>
+<p>My current research focuses on <strong>embodied in-context learning (ICL)</strong> and <strong>AI agents</strong>. I’m interested in how a robot can use a few demonstrations to adapt to a new task at inference time, and how an agent can use feedback from its actions to decide what to do next.</p>
 </div>
 </header>
 <nav aria-label="Page sections">
-<a href="#research">Current research</a><a href="#publications">Publications</a><a href="#education">Education</a>
+<a href="#publications">Papers &amp; preprints</a><a href="#projects">Industry projects</a><a href="#education">Education</a>
 </nav>
-<section id="research">
-<h2>Current research</h2>
-
-
-
-<article>
-<h3>RestoraMind: Thinking with Degradations and Tools toward Real-world Image Restoration</h3>
-<p class="citation">First author <span>·</span> Industry research collaboration</p>
-<p>When an image contains several degradations, the best tool to use next can depend on what the last tool fixed. I built an agentic RL framework that lets a multimodal model inspect each intermediate image and decide which restoration tool to apply next.</p>
-</article>
-</section>
 <section id="publications">
-<h2>Selected publications</h2>
+<h2>Selected papers and preprints</h2>
+<article>
+<h3><a href="https://arxiv.org/abs/2611.25777">Hindsight Self-Distillation: Teaching Robots to Act from the Present</a></h3>
+<p class="citation"><strong>Haisen He</strong>, Yechi Liu, Tianle Shi, Haoyun Liu, Chuanzhang Meng, Tiancai Jiao, Yifan Bai, Xinyuan Chang, SongLin Dong, Zhiheng Ma</p>
+<p class="journal">arXiv preprint, November 2026</p>
+<p>During training, a teacher uses later frames in a demonstration to guide a student policy that sees only the current observation. At deployment, the student encodes that observation once and reuses it across action denoising steps. HSD achieved 98.50% average success on LIBERO and 92.31% on RoboTwin 2.0.</p>
+</article>
 <article>
 <h3>Continuous Expert Assembly: Instance-Conditioned Low-Rank Residuals for All-in-One Image Restoration</h3>
 <p class="citation"><strong>Haisen He</strong> (first author) <span>·</span> NeurIPS 2026, accepted</p>
@@ -55,6 +50,14 @@
 <h3><a href="https://doi.org/10.1515/bmt-2021-0253">A method to classify bone marrow cells with rejected option</a></h3>
 <p class="citation">Liang Guo, Peiduo Huang, <strong>Haisen He</strong>, et al.</p>
 <p class="journal">Biomedical Engineering / Biomedizinische Technik, 2022</p>
+</article>
+</section>
+<section id="projects">
+<h2>Industry projects</h2>
+<article>
+<h3>RestoraMind</h3>
+<p class="citation">Industry collaboration · Image restoration</p>
+<p>I built an agent that selects image restoration tools for photos with multiple degradations. After each tool runs, the agent inspects the result and decides what to try next. The project explores how reinforcement learning can improve that sequence of decisions.</p>
 </article>
 </section>
 <section id="education">
